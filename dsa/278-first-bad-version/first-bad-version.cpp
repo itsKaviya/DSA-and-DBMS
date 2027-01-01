@@ -7,7 +7,7 @@ public:
         int st = 1, en = n;
 
         while(st < en){
-            int mid = st + (en - st)/2;
+            int mid = st+(en-st)/2;
 
             if(isBadVersion(mid)){
                 en = mid;
